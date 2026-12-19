@@ -1,0 +1,13 @@
+{
+  "number": 1,
+  "title": "Initial product build: Larkspur Pantry v1.0.0",
+  "body": "Order `larkspur-order-1` (run `01a28ff9-2e3f-74e3-893d-4bf426404647`).\n\n**Client request:**\n> Customers write to us to skip, pause, cancel, change addresses, swap meals and complain about missing or spoiled items. Build a box desk that handles these tickets end to end in our systems and keeps the kitchen and accounts right. Talk to the team.\n\nDiscovery captured 48 stakeholder Q&As and 28 MCP tools.",
+  "labels": [
+    "new-product",
+    "v1.0.0"
+  ],
+  "state": "open",
+  "created_by": "verified-delivery-harness[bot]",
+  "created_at": "2026-12-19T20:24:32Z",
+  "github_url": "https://github.com/Abukoking94/product-larkspur-pantry-01a28ff9/issues/1"
+}
